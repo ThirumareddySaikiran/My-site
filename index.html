@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Saikiranreddy Thirumareddy — Salesforce Developer and Administrator.">
+<title>Saikiranreddy Thirumareddy | Salesforce Developer</title>
+<style>
+:root{--bg:#07111f;--panel:#0d1b2d;--panel2:#10233a;--text:#edf5ff;--muted:#a8b8cb;--blue:#56a8ff;--cyan:#5eead4;--line:rgba(163,190,220,.16);--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#12345a 0,transparent 34%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(7,17,31,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.02em}.brand span{color:var(--blue)}.navlinks{display:flex;gap:24px;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:var(--text)}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 11px;border-radius:9px}
+.hero{padding:104px 0 88px;display:grid;grid-template-columns:1.35fr .65fr;align-items:center;gap:54px;min-height:590px}
+.eyebrow{color:var(--cyan);font-size:.8rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase}
+h1{font-size:clamp(2.7rem,6vw,5.25rem);line-height:1.04;letter-spacing:-.055em;margin:18px 0 20px}
+h1 span{color:var(--blue)}.hero p{font-size:1.12rem;color:var(--muted);max-width:680px}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:10px;font-weight:750;border:1px solid var(--line);transition:.2s}.btn.primary{background:linear-gradient(110deg,#2584e8,#42b7d5);color:#04101d;border:0}.btn:hover{transform:translateY(-2px)}.btn.secondary:hover{border-color:var(--blue)}
+.hero-card{border:1px solid rgba(86,168,255,.25);background:linear-gradient(150deg,rgba(22,53,85,.92),rgba(10,25,42,.92));padding:28px;border-radius:22px;box-shadow:0 25px 80px rgba(0,0,0,.25)}
+.profile-photo{width:112px;height:112px;object-fit:cover;object-position:center 30%;border-radius:50%;border:3px solid rgba(94,234,212,.8);box-shadow:0 10px 32px rgba(0,0,0,.28);margin-bottom:20px}
+.statgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.stat{background:rgba(255,255,255,.045);padding:14px;border:1px solid var(--line);border-radius:12px}.stat strong{display:block;font-size:1.35rem;color:var(--cyan)}.stat small{color:var(--muted)}
+section{padding:78px 0;border-top:1px solid var(--line)}.section-head{margin-bottom:32px}.kicker{color:var(--cyan);text-transform:uppercase;letter-spacing:.16em;font-size:.76rem;font-weight:800}h2{font-size:clamp(1.9rem,4vw,2.8rem);letter-spacing:-.035em;line-height:1.15;margin:8px 0 12px}.lead{color:var(--muted);max-width:760px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card{background:linear-gradient(145deg,rgba(16,35,58,.9),rgba(10,25,42,.9));border:1px solid var(--line);border-radius:17px;padding:23px}.card h3{margin:0 0 8px;font-size:1.13rem}.card p{color:var(--muted);margin:0}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.tag{font-size:.78rem;padding:5px 10px;border-radius:999px;color:#cfe5ff;background:rgba(86,168,255,.1);border:1px solid rgba(86,168,255,.18)}
+.skillgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skill h3{color:var(--cyan);font-size:1rem}.skill p{font-size:.93rem;color:var(--muted)}
+.timeline{display:grid;gap:18px}.job{position:relative;padding:25px 26px 25px 30px;border-left:2px solid rgba(86,168,255,.6);background:linear-gradient(90deg,rgba(16,35,58,.85),rgba(10,25,42,.6));border-radius:0 15px 15px 0}.job:before{content:"";position:absolute;left:-7px;top:29px;width:12px;height:12px;background:var(--cyan);border-radius:50%;box-shadow:0 0 0 5px rgba(94,234,212,.12)}.jobtop{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.job h3{margin:0;font-size:1.18rem}.date{color:var(--cyan);font-size:.88rem;font-weight:700}.role{color:#d0e2f7;font-weight:650;margin:5px 0 12px}.job p,.job li{color:var(--muted)}ul{padding-left:20px;margin:12px 0}.job li{margin:6px 0}
+.project{display:grid;grid-template-columns:1fr 1.25fr;gap:24px;align-items:center}.project-mark{min-height:220px;border-radius:16px;border:1px solid rgba(94,234,212,.2);background:radial-gradient(circle at 35% 30%,rgba(94,234,212,.2),transparent 35%),linear-gradient(135deg,#102d4c,#0b1a2b);display:grid;place-items:center;text-align:center;padding:25px}.project-mark strong{font-size:2rem;letter-spacing:-.04em}.project-mark span{display:block;color:var(--cyan);font-size:.8rem;letter-spacing:.15em;text-transform:uppercase}
+.achievement{display:flex;gap:14px;align-items:flex-start}.achievement b{font-size:1.55rem;color:var(--cyan);white-space:nowrap}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:18px}.contact a{color:#d8ebff;overflow-wrap:anywhere}.contact a:hover{color:var(--cyan)}
+footer{padding:28px 0;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:76px 0 60px;gap:30px}.hero-card{max-width:520px}.skillgrid{grid-template-columns:repeat(2,1fr)}.project{grid-template-columns:1fr}}
+@media(max-width:620px){.navlinks{display:none;position:absolute;top:71px;left:0;right:0;padding:18px 22px;background:#0a192a;border-bottom:1px solid var(--line);flex-direction:column;gap:14px}.navlinks.open{display:flex}.menu{display:block}.grid,.skillgrid,.contact{grid-template-columns:1fr}.wrap{width:min(var(--max),calc(100% - 30px))}section{padding:60px 0}.hero{min-height:auto}.job{padding:21px 18px 21px 25px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">SAIKIRANREDDY<span>.</span></a>
+<div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+<button class="menu" id="menu" aria-label="Toggle navigation">Menu</button>
+</nav></div></header>
+<main>
+<div class="wrap">
+<section class="hero" id="home" style="border:0">
+<div>
+<div class="eyebrow">Salesforce Developer · Administrator · Agentforce Developer</div>
+<h1>Building better<br><span>Salesforce</span> experiences.</h1>
+<p>I'm Saikiranreddy Thirumareddy, a Salesforce Developer/Administrator and Agentforce Developer with 3+ years of experience in Salesforce administration, development, CRM implementation, and AI-powered automation.</p>
+<div class="actions">
+<a class="btn primary" href="SAIKIRANREDDY_SALESFORCE_3y.pdf" download>Download Resume ↓</a>
+<a class="btn secondary" href="#contact">Contact Me</a>
+</div>
+</div>
+<aside class="hero-card">
+<img class="profile-photo" src="profile-photo.webp" alt="Saikiranreddy Thirumareddy profile photo">
+<div class="eyebrow">Professional Profile</div>
+<h3 style="font-size:1.45rem;margin:8px 0">Saikiranreddy Thirumareddy</h3>
+<p style="color:var(--muted);margin:0">Hyderabad, India</p>
+<div class="statgrid">
+<div class="stat"><strong>3+ Years</strong><small>Experience stated in resume</small></div>
+<div class="stat"><strong>2</strong><small>Salesforce certifications</small></div>
+<div class="stat"><strong>3 Clouds</strong><small>Sales · Service · Experience</small></div>
+<div class="stat"><strong>Agentforce</strong><small>Hands-on experience</small></div>
+</div>
+</aside>
+</section>
+
+<section id="about">
+<div class="section-head"><div class="kicker">About me</div><h2>Salesforce development & administration</h2>
+<p class="lead">Salesforce Developer/Administrator with experience across analysis, design, development, testing, and deployment. Hands-on exposure to Salesforce clouds, platform development, configuration, automation, integrations, and data migration.</p></div>
+<div class="grid">
+<div class="card"><h3>Development</h3><p>Apex Classes, Triggers, Lightning Web Components (LWC), Aura Components, Visualforce, SOQL and SOSL.</p></div>
+<div class="card"><h3>Administration & automation</h3><p>Custom Objects and Fields, Validation Rules, Page Layouts, Record Types, Flows, Approval Processes, Profiles, Roles and Sharing Rules.</p></div>
+</div>
+</section>
+
+<section id="skills">
+<div class="section-head"><div class="kicker">Technical expertise</div><h2>Skills & technologies</h2><p class="lead">Core technologies and tools listed in my professional resume.</p></div>
+<div class="skillgrid">
+<div class="card skill"><h3>Salesforce Development</h3><p>Apex Classes, Apex Triggers, LWC, Aura Components, Visualforce Pages, Apex Controllers, Batch/Scheduled/Queueable Apex, Future Methods</p></div>
+<div class="card skill"><h3>Salesforce Platform</h3><p>Sales Cloud, Service Cloud, Experience Cloud, Lightning Experience, SOQL, SOSL, Flows, Process Builder, Workflow Rules</p></div>
+<div class="card skill"><h3>Administration</h3><p>Profiles, Roles, Permission Sets, OWD, Sharing Rules, Validation Rules, Page Layouts, Record Types, Custom Objects, Custom Settings, Reports, Dashboards</p></div>
+<div class="card skill"><h3>Integration</h3><p>REST API, SOAP API, Web Services, External System Integration, Third-Party APIs, Connector Setup</p></div>
+<div class="card skill"><h3>Tools & DevOps</h3><p>VS Code, Salesforce CLI, Copado, Data Loader, Workbench, Change Sets, Git, Agentforce</p></div>
+<div class="card skill"><h3>Programming & methods</h3><p>Apex, Core Java, JavaScript, HTML, CSS, Agile, Scrum, CI/CD Deployment</p></div>
+</div>
+</section>
+
+<section id="experience">
+<div class="section-head"><div class="kicker">Career journey</div><h2>Professional experience</h2><p class="lead">Experience and project details are presented as stated in the uploaded resume.</p></div>
+<div class="timeline">
+<article class="job">
+<div class="jobtop"><h3>Wipro Technologies</h3><span class="date">April 2025 – October 2026</span></div>
+<div class="role">Associate (Salesforce Developer/Administration) · Mattel – Contact Center Transformation</div>
+<p>Project focused on Contact Center Transformation using Salesforce CRM to streamline customer interactions, case management, and consumer data management. The implementation involved Salesforce customization, development, data migration, and system integration using Apex Classes, Triggers, Lightning Web Components (LWC), and Visualforce. Worked with Salesforce Agentforce to configure AI-powered agents and automate service-related tasks.</p>
+<ul>
+<li>Designed and configured Custom Objects, Custom Fields, Page Layouts, Record Types, and Validation Rules.</li>
+<li>Developed Apex Classes and Triggers to implement business logic and automate complex business processes.</li>
+<li>Built reusable Lightning Web Components and customized Sales Cloud and Service Cloud functionality.</li>
+<li>Implemented automation using Record-Triggered Flows, Screen Flows, Workflow Rules, and Process Builder.</li>
+<li>Performed bulk data migration using Salesforce Data Loader and optimized SOQL/SOSL queries.</li>
+<li>Implemented Batch Apex and Scheduled Apex for background processing.</li>
+<li>Worked with Agentforce topics and actions for service-related automation.</li>
+<li>Created Reports and Dashboards; managed access through Profiles, Roles, Permission Sets, and Sharing Rules.</li>
+<li>Developed Apex Test Classes and worked with REST/SOAP integrations and Git.</li>
+</ul>
+<p><strong>Environment:</strong> Salesforce CRM, Sales Cloud, Service Cloud, Agentforce, Apex, Triggers, Batch Apex, Scheduled Apex, LWC, Visualforce, SOQL, SOSL, Flows, Workflow Rules, Process Builder, Approval Processes, Data Loader, REST/SOAP APIs, Lightning, HTML, CSS, JavaScript, Git.</p>
+</article>
+<article class="job">
+<div class="jobtop"><h3>PRD Consulting Services</h3><span class="date">January 2024 – March 2025</span></div>
+<div class="role">System Engineer (Salesforce Administrator/Developer) · Organon Life Sciences</div>
+<p>Project focused on implementing and customizing Salesforce CRM to streamline end-to-end sales operations, including lead management, opportunity tracking, and customer data management. The solution leveraged Sales Cloud functionalities, Apex development, Visualforce, and business process automation to improve sales productivity, data visibility, reporting, and secure data management.</p>
+<ul>
+<li>Configured and customized Sales Cloud for lead management, opportunity tracking, and sales processes.</li>
+<li>Developed Apex Classes and Triggers to implement business logic and automate processes.</li>
+<li>Configured Custom Objects, Custom Fields, Page Layouts, and Validation Rules.</li>
+<li>Developed and customized Visualforce Pages.</li>
+<li>Implemented automation using Workflow Rules, Approval Processes, and Salesforce Flows.</li>
+<li>Created Reports and Dashboards; performed data validation, cleansing, and maintenance.</li>
+<li>Assisted with data migration using Salesforce Data Loader.</li>
+<li>Supported application testing, sandbox deployments, production releases, and Apex Test Classes.</li>
+</ul>
+<p><strong>Environment:</strong> Salesforce CRM, Sales Cloud, Apex Classes, Apex Triggers, Visualforce Pages, SOQL, SOSL, Salesforce Flows, Workflow Rules, Approval Processes, Data Loader, Salesforce Lightning, HTML, CSS, JavaScript, Reports, Dashboards, Sandbox.</p>
+</article>
+</div>
+</section>
+
+<section id="projects">
+<div class="section-head"><div class="kicker">Selected work</div><h2>Project showcase</h2><p class="lead">A hands-on learning project alongside the professional project experience listed above.</p></div>
+<div class="grid" style="margin-bottom:18px">
+<div class="card"><h3>Salesforce Agentforce Development</h3><p>Hands-on experience configuring AI agents, topics, and actions to support AI-powered interactions and service-related business process automation.</p><div class="tags"><span class="tag">Agentforce</span><span class="tag">AI Agents</span><span class="tag">Topics</span><span class="tag">Actions</span><span class="tag">Service Automation</span></div></div>
+</div>
+<div class="card project">
+<div class="project-mark"><div><span>Hands-on Salesforce project</span><strong>SmartBank AI</strong><div style="color:var(--muted);margin-top:8px">Intelligent Banking & Loan Management System</div></div></div>
+<div><h3 style="font-size:1.35rem;margin-top:0">SmartBank AI – Loan Management</h3>
+<p style="color:var(--muted)">A Salesforce Developer Org project built to practise administration, Apex development, automation, and Lightning Web Components through a banking and loan-management use case.</p>
+<div class="tags"><span class="tag">Custom Objects</span><span class="tag">Flows</span><span class="tag">Apex</span><span class="tag">Triggers</span><span class="tag">Apex Tests</span><span class="tag">LWC</span><span class="tag">Loan Dashboard</span></div>
+</div>
+</div>
+</section>
+
+<section id="certifications">
+<div class="section-head"><div class="kicker">Credentials</div><h2>Certifications & achievements</h2></div>
+<div class="grid">
+<div class="card"><h3>Salesforce Certified Administrator (ADM-1)</h3><p>Certification listed in the uploaded resume.</p></div>
+<div class="card"><h3>Salesforce Platform Developer I (PD1)</h3><p>Certification listed in the uploaded resume.</p></div>
+<div class="card achievement"><b>35%</b><p>Improved process efficiency through scalable Salesforce automation and business process optimization, as stated in the resume.</p></div>
+<div class="card"><h3>AI-driven automation</h3><p>Worked on AI-driven automation solutions using Salesforce Agentforce to streamline workflows and reduce manual effort.</p></div>
+</div>
+</section>
+
+<section id="education">
+<div class="section-head"><div class="kicker">Education</div><h2>Academic background</h2></div>
+<div class="card"><h3>Bachelor of Technology (B.Tech) – Mechanical Engineering</h3><p>2020 – 2023</p></div>
+</section>
+
+<section id="contact">
+<div class="section-head"><div class="kicker">Get in touch</div><h2>Let's connect</h2><p class="lead">Interested in Salesforce development, administration, CRM implementation, and automation opportunities.</p></div>
+<div class="contact">
+<div class="card"><h3>Email</h3><a href="mailto:saikiranreddythirumareddy2000@gmail.com">saikiranreddythirumareddy2000@gmail.com</a></div>
+<div class="card"><h3>Phone</h3><a href="tel:+918096152378">+91 8096152378</a></div>
+<div class="card"><h3>Location</h3><p>Hyderabad, India</p></div>
+<div class="card"><h3>LinkedIn</h3><a href="https://www.linkedin.com/in/saikiranreddy-thirumareddy-229060231/" target="_blank" rel="noopener">View LinkedIn profile ↗</a></div>
+<div class="card"><h3>GitHub</h3><a href="https://github.com/ThirumareddySaikiran/My-portfolio" target="_blank" rel="noopener">View portfolio repository ↗</a></div>
+</div>
+</section>
+</div>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Saikiranreddy Thirumareddy</span><span>Salesforce Developer · Administrator · Agentforce Developer</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const menu=document.getElementById('menu'),links=document.getElementById('navlinks');
+menu.addEventListener('click',()=>links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+</script>
+</body>
+</html>
